@@ -85,7 +85,7 @@ New, not tested in game yet. Built for Pulsar's Interim (.NET 10) and Legacy (.N
 - `Stats/StatCatalog.cs` lists the stats; `Stats/Reflect.cs` does the by-name lookups (read-only, fixed names).
 - `Ui/MonitorScreen.cs` is an ordinary game screen: it takes the mouse, and Esc closes it the game's own way. It draws plain rectangles and text with `MyGuiManager` and matches clicks against what it drew.
 - `Ui/PinOverlay.cs` is a top-most debug screen that never takes focus or input, like the one the FPS Counter plugin uses.
-- `Log/PerfLog.cs` writes the log file; `Log/Exporter.cs` writes exports.
+- `Logging/PerfLog.cs` writes the log file; `Logging/Exporter.cs` writes exports.
 
 ## Building
 

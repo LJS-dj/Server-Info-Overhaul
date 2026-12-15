@@ -114,12 +114,6 @@ internal sealed class MonitorScreen : MyGuiScreenBase
 
     public override string GetFriendlyName() => "ServerInfoOverhaulMonitor";
 
-    public override bool CloseScreen()
-    {
-        Save();
-        return base.CloseScreen();
-    }
-
     private static void Save()
     {
         try
@@ -194,6 +188,7 @@ internal sealed class MonitorScreen : MyGuiScreenBase
             case Hit.Row:
                 selected = region.Stat;
                 config.SelectedStat = region.Stat.Id;
+                Save();
                 break;
             case Hit.Pin:
                 config.SetPinned(region.Stat.Id, !config.IsPinned(region.Stat.Id));
@@ -205,6 +200,7 @@ internal sealed class MonitorScreen : MyGuiScreenBase
                 break;
             case Hit.Range:
                 config.RangeMinutes = region.Value;
+                Save();
                 break;
             case Hit.LogFile:
                 config.WriteLog = !config.WriteLog;
