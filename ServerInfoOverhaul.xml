@@ -17,4 +17,5 @@
     <SourceDirectories>
         <Directory>ClientPlugin</Directory>
     </SourceDirectories>
+    <Commit>a5167484fbb62a7fda34f08d1ca7d2c3976e7d52</Commit>
 </PluginData>
