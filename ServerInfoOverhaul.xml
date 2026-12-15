@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+    <Id>8B1E1D57-C16F-4B99-9E88-1260D8F3AFCB</Id>
+    <RepoId>LJS-dj/Server-Info-Overhaul</RepoId>
+    <FriendlyName>Server Info Overhaul</FriendlyName>
+    <Author>LJS-dj</Author>
+    <Tooltip>Press [ and ] together for a task manager style monitor of FPS, sim speeds, ping, network, memory and more.</Tooltip>
+    <Description>
+        Press [ and ] at the same time to open a task manager style monitor: every stat in a list with its value and a small chart, and the one you click shown large, with average, 1% low or 99th percentile, min and max. Esc closes it.
+
+        Stats: FPS, frame times, client and server sim speed, CPU, thread, render and GPU load, ping, players, PCU, download and upload, memory, garbage collections, grids, blocks, characters and floating objects. All are read from your own game; nothing is sent to or asked of the server.
+
+        Pin any stat to a small box in a corner of the screen. Tick any stat to save it to a CSV log, or export the time shown to a CSV file.
+
+        Settings in the Plugins menu.
+    </Description>
+    <SourceDirectories>
+        <Directory>ClientPlugin</Directory>
+    </SourceDirectories>
+</PluginData>
